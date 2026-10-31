@@ -1,3 +1,4 @@
+import numpy as np
 rows = int(input("Введите количество строк числом: "))  # строки
 cols = int(input("Введите количество столбцов числом: "))  # столбцы
 
@@ -15,7 +16,18 @@ def set_matric_size():
 
 
 def new_matric():
-    pass
+    print('Создание массива')
+    print('1. Автоматически')
+    print('2. Вручную')
+    print('3. Назад')
+    user_choice = input("Выберите вариант создания (1-3): ")
+    if user_choice == '1':
+        for x in range():
+            ...
+    elif user_choice == '2':
+        new_matric()
+    elif user_choice == '3':
+        return None
 
 
 def check_matric():
