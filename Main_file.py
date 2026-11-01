@@ -43,7 +43,10 @@ def new_matric():
 
 
 def check_matric():
-    pass
+    if matrix is None:
+        print('Матрица не создана!')
+    else:
+        print(matrix)
 
 
 while True:
@@ -57,3 +60,5 @@ while True:
         check_matric()
     elif choice == '4':
         ...
+    elif choice == '5':
+        break
