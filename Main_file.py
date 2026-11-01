@@ -1,6 +1,7 @@
 import numpy as np
 rows = int(input("Введите количество строк числом: "))  # строки
-cols = int(input("Введите количество столбцов числом: "))  # столбцы
+cols = int(input("Введите количество столбцов числом: ")) # столбцы
+matrix = None
 
 def menu():
     print('Главное меню')
@@ -16,18 +17,21 @@ def set_matric_size():
 
 
 def new_matric():
+    global matrix
     print('Создание массива')
     print('1. Автоматически')
     print('2. Вручную')
     print('3. Назад')
     user_choice = input("Выберите вариант создания (1-3): ")
     if user_choice == '1':
-        for x in range():
-            ...
+        matrix = np.random.randint(1, 100, size=(rows, cols))
     elif user_choice == '2':
-        new_matric()
-    elif user_choice == '3':
-        return None
+        matrix = np.zeros((rows, cols))
+        for x in range(rows):
+            for y in range(cols):
+                value = int(input(f'Введите число {x}-ой строки, {y}-ого столбца: '))
+                matrix[x, y] = value
+    return None
 
 
 def check_matric():
