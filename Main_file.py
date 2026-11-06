@@ -101,7 +101,13 @@ def func_n4():
         print('Матрица не создана!')
         print('-----------------------')
     else:
-        pass
+        for rows in range(len(matrix)):
+            if 0 in matrix[rows]:
+                print(f'В строке номер {rows + 1} есть ноль')
+                continue
+            else:
+                print(f'Сумма чисел в строке {rows + 1} равно: {sum(matrix[rows])}')
+        print('-----------------------')
 
 
 def func_n5(matrix):
@@ -113,6 +119,7 @@ def func_n5(matrix):
         sum_cols = matrix.sum(axis=0)
     print(f'Сумма(ы) строк: {sum_rows}, сумма(ы) столбцов: {sum_cols}')
     print('-----------------------')
+
 
 def choice_func():
     print('Выбор функции')
